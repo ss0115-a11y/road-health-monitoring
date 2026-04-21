@@ -1,0 +1,9 @@
+path: C:/Road Health
+train: train/images
+val: valid/images
+
+# CHANGE THIS TO 4 (to match your dataset labels 0, 1, 2, 3)
+nc: 4
+
+# Standard class mapping for these datasets:
+names: ['Longitudinal Crack', 'Transverse Crack', 'Alligator Crack', 'Pothole']
